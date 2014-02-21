@@ -1,2 +1,2 @@
 Welcome to the lightbeam wiki!
-* [Roadmap](/Roadmap/)
+* [Roadmap](/lightbeam/roadmap/)
