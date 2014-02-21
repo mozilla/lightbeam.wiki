@@ -1,2 +1,2 @@
 Welcome to the lightbeam wiki!
-* [Roadmap](/lightbeam/wiki/Roadmap/)
+* [Roadmap](/mozilla/lightbeam/wiki/Roadmap/)
