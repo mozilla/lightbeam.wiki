@@ -18,10 +18,12 @@ Emphasis on balance, transparency, choice.
 ![widget](https://raw.github.com/mozilla/lightbeam/master/doc/slides/stanford-workshop-2014-02-25/img/ht_concept_widget.png)
 Talk about sidebar view
 Emphasis on transparency, simplicity
+Future of mobile
 
 # Firefox users can avoid tracking
 Talk about blocking heuristics
 Emphasis on simplicity
+How do we make tracing data effective
 
 # Firefox users have equal access to Lightbeam
 Talk about native Firefox integration
