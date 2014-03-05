@@ -6,7 +6,7 @@
 * Eliminate advertising as a business model.
 
 # Background
-In 2013, the public discussion around privacy focussed heavily on the wholesale collection of data and metadata from browsing and cell phone usage. Tracking has entered the public consciousness thanks to the Verizon revelations, Edward Snowden’s whistleblowing on the NSA, multi-national government involvement in surveillance, and news coverage on ad-tech companies monetizing browsing histories through tracking.
+We define tracking as the construction of profile data of a particular person by correlating visits across multiple websites. There are many reasons for organizations to engage in tracking, including behavioral advertising, customized content, conversions, and government surveillance. In 2013, Edward Snowden's revelations showed that the industry and government tracking are intertwined. [industry and government tracking are intertwined](http://www.washingtonpost.com/blogs/the-switch/wp/2013/12/10/nsa-uses-google-cookies-to-pinpoint-targets-for-hacking/).
 
 Advertising is a legitimate business model for content providers. Currently much of the open web is only available depends on advertising revenue in order not to charge consumers.
 
