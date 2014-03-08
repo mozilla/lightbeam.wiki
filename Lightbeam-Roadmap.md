@@ -49,10 +49,17 @@ Emphasis on simplicity
 How do we make tracing data effective
 -->
 
-# Accessibility: Lightbeam is available to all Firefox users.
+# Accessibility: Lightbeam is easy to use and available to all Firefox users.
 
 Currently Lightbeam is implemented as a Firefox addon. This limits the accessibility of Lightbeam to Firefox users, because first they must discover it before installing it. In particular, for users who have enabled Do Not Track in Firefox, they should be able to take advantage of Lightbeam's blocking functionality without having to install an addon.
 
 Lightbeam's main source of information comes from the Firefox event, "http-on-examine-response" and its blocking mechanism uses nsIContentPolicy. The fact that Lightbeam is implemented at the addon layer means that other addons may interfere with its operation, which may lead to inaccurate detection of third-party connections and an overall confusing user experience. If Lightbeam were implemented natively, we could improve its performance, stability, and accuracy.
+
+Lightbeam's current UI may be too complex. Options for improving the utility of the UI include:
+* Eliminate the clock UI.
+* Eliminate unused information, such as possibly the last-modified timestamps.
+* Simplify textual descriptions.
+* Automatically filter information that is most important (related to the sidebar view)
+* Introduce simple indicators (such as a audio indicator, or a ok-or-not score) for when the user is being tracked.
 
 Alex's wishlist: https://etherpad.mozilla.org/lightbeam-roadmap
