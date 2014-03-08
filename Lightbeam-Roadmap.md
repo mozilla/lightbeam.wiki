@@ -1,7 +1,7 @@
 # Goals
-* Show people how and when they are being tracked and give them the ability to reduce tracking.
-* Incentivize tracking domains and publishers to be more transparent about tracking.
+* Show people how and when they are being tracked.
 * Enable users who don't want to be tracked to avoid tracking.
+* Incentivize tracking domains and publishers to be more transparent about tracking.
 
 # Non-goals
 * Eliminate advertising as a business model.
