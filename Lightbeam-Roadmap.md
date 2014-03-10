@@ -39,7 +39,7 @@ Currently, technical and policy decisions around tracking mechanisms such as coo
 Two tangible products that will come out data contribution and aggregation include:
 
 1. A publicly accessible API for querying aggregated data.
-2. A publicly accessible dashboard of aggregated data.
+2. A publicly accessible dashboard of graphs built from aggregated data.
 
 Data from individual users will never be shared publicly. For more information on why, please see [Sharing Data in Lightbeam.](https://docs.google.com/a/mozilla.com/document/d/1ai2Fhl_DjqdXcIpmmeu9qJmGcaUmKngvFJ66T8yEe4s/edit?usp=sharing)
 
