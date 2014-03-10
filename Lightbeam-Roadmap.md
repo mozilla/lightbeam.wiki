@@ -56,7 +56,7 @@ Our deliverables for this capability are:
 1. The ability to identify tracking domains automatically based on one of the below.
 2. The ability to block traffic to tracking domains.
 
-Note that if a domain has publicly declared that they obey DNT (or implements [Tracking Preference Expression](http://www.w3.org/TR/tracking-dnt/), we should provide the option to selectively enable traffic to those tracking domains.
+Note that if a domain has publicly declared that they obey DNT (or implements [Tracking Preference Expression](http://www.w3.org/TR/tracking-dnt/)), we should provide the option to selectively enable traffic to those tracking domains.
 
 ## Ways to detect tracking sites
 1. [TrackingObserver](trackingobserver.cs.washington.edu) from Roesner and Kohno makes progress in classifying tracking domains by the shape of their network graph. For example, if third-party content from a particular domain is included across many first-party sites, the domain has the capability to track.
@@ -78,7 +78,7 @@ Currently Lightbeam is implemented as a Firefox addon. This limits the accessibi
 
 Lightbeam's main source of information comes from the Firefox event, "http-on-examine-response" and its blocking mechanism uses nsIContentPolicy. The fact that Lightbeam is implemented at the addon layer means that other addons may interfere with its operation, which may lead to inaccurate detection of third-party connections and an overall confusing user experience. If Lightbeam were implemented natively, we could improve its performance, stability, and accuracy.
 
-Lightbeam's current UI may be too complex. We plan to improve the UI by:
+Lightbeam's current UI may be too complex. To improve the UI, we will:
 
 * Eliminate the clock UI.
 * Eliminate unused information, such as possibly the last-modified timestamps.
