@@ -23,14 +23,16 @@ Our roadmap for 2014 therefore focuses on three areas: transparency, choice, and
 The current graph view in Lightbeam displays all of the a user's history since installing the addon in a dedicated tab. It is a powerful view, but it doesn't inform the user which connections are active currently. To address this issue, Lightbeam should have a per-tab sidebar or widget view that shows the user all of the active connections on that page. Knowing which connections are active at any given moment makes Lightbeam data actionable. For example, Lightbeam has a feature that allows a user to block any given site. Choosing to block a site to which there is no active connection will not have an immediate affect. Focusing on current connections also makes it possible to port Lightbeam to mobile, which makes Lightbeam more accessible to more people.
 
 ![widget](https://raw.github.com/mozilla/lightbeam/master/doc/slides/stanford-workshop-2014-02-25/img/ht_concept_widget.png)
+
 Above is Sabrina Ng's mockups of a widget that may be more useful for mobile devices.
 
 ![sidebar view](https://raw.github.com/mozilla/lightbeam/master/doc/slides/stanford-workshop-2014-02-25/img/ht_conceptUI_browser.png)
+
 This mockup of a sidebar view may be more appropriate for desktop.
 
 <!-- Emphasis on transparency, simplicity -->
 
-# Transparency: Lightbeam data informs technology and policy decisions around tracking mechanisms.
+# Transparency: Lightbeam data transforms the tracking ecosystem.
 
 Currently, technical and policy decisions around tracking mechanisms such as cookies are not based experiments conducted on publicly available data sets. Lightbeam strives to enable work in this area to be reproducible and open by encouraging its users to contribute their Lightbeam graphs back to Mozilla, so aggregate, de-identified data can be shared with the scientific community.
 
