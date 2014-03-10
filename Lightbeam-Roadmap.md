@@ -62,4 +62,6 @@ Lightbeam's current UI may be too complex. Options for improving the utility of 
 * Automatically filter information that is most important (related to the sidebar view)
 * Introduce simple indicators (such as a audio indicator, or a ok-or-not score) for when the user is being tracked.
 
+<!--
 Alex's wishlist: https://etherpad.mozilla.org/lightbeam-roadmap
+-->
