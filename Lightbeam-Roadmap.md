@@ -81,7 +81,6 @@ Lightbeam's main source of information comes from the Firefox event, "http-on-ex
 Lightbeam's current UI may be too complex. To improve the UI, we will:
 
 * Eliminate the clock UI.
-* Eliminate unused information, such as possibly the last-modified timestamps.
 * Simplify textual descriptions.
 * Automatically filter information that is most important (related to the sidebar view)
 * Introduce simple indicators (such as a audio indicator, or a ok-or-not score) for when the user is being tracked.
