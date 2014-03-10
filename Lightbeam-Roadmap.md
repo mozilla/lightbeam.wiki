@@ -51,6 +51,13 @@ Neither DNT nor AdChoices is guaranteed to work. Hence, Lightbeam should provide
 
 Note that a sidebar or widget view is crucial in implementing this feature: blocking content from loading may break how websites are rendered, and without an accurate view into current active connections (or blocked sites) the user will be at a loss to understand problems.
 
+Our deliverables for this capability are:
+
+1. The ability to identify tracking domains automatically based on one of the below.
+2. The ability to block traffic to tracking domains.
+
+Note that if a domain has publicly declared that they obey DNT (or implements [Tracking Preference Expression](http://www.w3.org/TR/tracking-dnt/), we should provide the option to selectively enable traffic to those tracking domains.
+
 ## Ways to detect tracking sites
 1. [TrackingObserver](trackingobserver.cs.washington.edu) from Roesner and Kohno makes progress in classifying tracking domains by the shape of their network graph. For example, if third-party content from a particular domain is included across many first-party sites, the domain has the capability to track.
 2. Use of shared Lightbeam data (collected by Lightbeam users who opt-in) may be useful in constructing a  global view of tracking domains, which we could then use for comprehensive coverage for all users.
