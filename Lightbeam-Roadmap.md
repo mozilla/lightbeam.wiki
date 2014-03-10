@@ -78,7 +78,8 @@ Currently Lightbeam is implemented as a Firefox addon. This limits the accessibi
 
 Lightbeam's main source of information comes from the Firefox event, "http-on-examine-response" and its blocking mechanism uses nsIContentPolicy. The fact that Lightbeam is implemented at the addon layer means that other addons may interfere with its operation, which may lead to inaccurate detection of third-party connections and an overall confusing user experience. If Lightbeam were implemented natively, we could improve its performance, stability, and accuracy.
 
-Lightbeam's current UI may be too complex. Options for improving the utility of the UI include:
+Lightbeam's current UI may be too complex. We plan to improve the UI by:
+
 * Eliminate the clock UI.
 * Eliminate unused information, such as possibly the last-modified timestamps.
 * Simplify textual descriptions.
