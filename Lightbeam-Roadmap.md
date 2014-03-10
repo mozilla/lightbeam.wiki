@@ -33,6 +33,7 @@ Below is Sabrina Ng's mockups of a widget and sidebar view.
 Currently, technical and policy decisions around tracking mechanisms such as cookies are not based experiments conducted on publicly available data sets. Lightbeam strives to enable work in this area to be reproducible and open by encouraging its users to contribute their Lightbeam graphs back to Mozilla, so aggregate, de-identified data can be shared with the scientific community.
 
 Two tangible products that will come out data contribution and aggregation include:
+
 1. A publicly accessible API for querying aggregated data.
 2. A publicly accessible dashboard of aggregated data.
 
