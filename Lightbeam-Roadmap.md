@@ -28,6 +28,16 @@ Below is Sabrina Ng's mockups of a widget and sidebar view.
 
 <!-- Emphasis on transparency, simplicity -->
 
+# Transparency: Lightbeam data informs technology and policy decisions around tracking mechanisms.
+
+Currently, technical and policy decisions around tracking mechanisms such as cookies are not based experiments conducted on publicly available data sets. Lightbeam strives to enable work in this area to be reproducible and open by encouraging its users to contribute their Lightbeam graphs back to Mozilla, so aggregate, de-identified data can be shared with the scientific community.
+
+Two tangible products that will come out data contribution and aggregation include:
+1. A publicly accessible API for querying aggregated data.
+2. A publicly accessible dashboard of aggregated data.
+
+Data from individual users will never be shared publicly. For more information on why, please see [Sharing Data in Lightbeam.](https://docs.google.com/a/mozilla.com/document/d/1ai2Fhl_DjqdXcIpmmeu9qJmGcaUmKngvFJ66T8yEe4s/edit?usp=sharing)
+
 # Choice: People can avoid being tracked.
 
 [Do Not Track](http://donottrack.us/) was the first major effort to enable users to opt-out of tracking in 2009. DNT cannot enforce this preference: rather, it is a way for users to declare their preference by sending an HTTP header in every request they they prefer not to be tracked. Around the same time the FTC investigated collection of user data by advertising platforms and asked the industry to come up with a self-regulatory mechanism, called [AdChoices](http://www.wordstream.com/blog/ws/2014/01/22/adchoices). Participation in AdChoices is voluntary: as of 2014 March 114 companies participate in this program.
