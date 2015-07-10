@@ -32,17 +32,6 @@ This mockup of a sidebar view may be more appropriate for desktop.
 
 <!-- Emphasis on transparency, simplicity -->
 
-# Transparency: Lightbeam data transforms the tracking ecosystem.
-
-Currently, technical and policy decisions around tracking mechanisms such as cookies are not based experiments conducted on publicly available data sets. Lightbeam strives to enable work in this area to be reproducible and open by encouraging its users to contribute their Lightbeam graphs back to Mozilla, so aggregate, de-identified data can be shared with the scientific community.
-
-Two tangible products that will come out data contribution and aggregation include:
-
-1. A publicly accessible API for querying aggregated data.
-2. A publicly accessible dashboard of graphs built from aggregated data.
-
-Data from individual users will never be shared publicly. For more information on why, please see [Sharing Data in Lightbeam.](https://docs.google.com/a/mozilla.com/document/d/1ai2Fhl_DjqdXcIpmmeu9qJmGcaUmKngvFJ66T8yEe4s/edit?usp=sharing)
-
 # Choice: People can avoid being tracked.
 
 [Do Not Track](http://donottrack.us/) was the first major effort to enable users to opt-out of tracking in 2009. DNT cannot enforce this preference: rather, it is a way for users to declare their preference by sending an HTTP header in every request they they prefer not to be tracked. Around the same time the FTC investigated collection of user data by advertising platforms and asked the industry to come up with a self-regulatory mechanism, called [AdChoices](http://www.wordstream.com/blog/ws/2014/01/22/adchoices). Participation in AdChoices is voluntary: as of 2014 March 114 companies participate in this program.
@@ -60,7 +49,6 @@ Note that if a domain has publicly declared that they obey DNT (or implements [T
 
 ## Ways to detect tracking sites
 1. [TrackingObserver](trackingobserver.cs.washington.edu) from Roesner and Kohno makes progress in classifying tracking domains by the shape of their network graph. For example, if third-party content from a particular domain is included across many first-party sites, the domain has the capability to track.
-2. Use of shared Lightbeam data (collected by Lightbeam users who opt-in) may be useful in constructing a  global view of tracking domains, which we could then use for comprehensive coverage for all users.
 3. Use of automated crawl data (whether through existing Talos performance tests, Sauce testing, or other automated harness) may also be useful in constructing a global view of tracking domains.
 4. Use of third-party reputation data such as [Web Ranking](http://wwwranking.webdatacommons.org/) may help us classify tracking sites. For example, a site that sets many cookies but has low ranking may be a tracking domain.
 5. Use of third-party APIs or lists for determining tracking data, similar to how Firefox consumes Safe Browsing data to identify phishing and malware sites.
