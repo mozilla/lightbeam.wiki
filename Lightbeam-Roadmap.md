@@ -74,7 +74,7 @@ Lightbeam's current UI may be too complex. To improve the UI, we will:
 * Introduce simple indicators (such as a audio indicator, or a ok-or-not score) for when the user is being tracked.
 
 # Timeline
-We track our progress through github milestones and aim to release approximately every month. To see the milestones for the next few releases, please visit https://github.com/mozilla/lightbeam/issues/milestones.
+We track our progress through github milestones and aim to release approximately every month. To see the milestones for the next few releases, please visit https://github.com/mozilla/lightbeam/milestones.
 
 <!--
 Alex's wishlist: https://etherpad.mozilla.org/lightbeam-roadmap
