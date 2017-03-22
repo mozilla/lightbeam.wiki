@@ -1,3 +1,5 @@
+**Update: Lightbeam development has stopped until it is [rewritten as a Web Extension](https://bugzilla.mozilla.org/show_bug.cgi?id=1342681).**
+
 # Goals
 * Show people how and when they are being tracked.
 * Enable users who don't want to be tracked to avoid tracking.
