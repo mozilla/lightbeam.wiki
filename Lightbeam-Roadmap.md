@@ -2,8 +2,6 @@
 * Show people how and when they are being tracked.
 * Enable users who don't want to be tracked to avoid tracking.
 
-<!-- Incentivize tracking domains and publishers to be more transparent about tracking.-->
-
 # Non-goals
 * Eliminate advertising as a business model.
 
@@ -53,13 +51,6 @@ Note that if a domain has publicly declared that they obey DNT (or implements [T
 4. Use of third-party reputation data such as [Web Ranking](http://wwwranking.webdatacommons.org/) may help us classify tracking sites. For example, a site that sets many cookies but has low ranking may be a tracking domain.
 5. Use of third-party APIs or lists for determining tracking data, similar to how Firefox consumes Safe Browsing data to identify phishing and malware sites.
 
-<!--
-http://www.dispatch.com/content/stories/business/2014/03/03/robocalls-online-ads-might-be-preventable.html--
-Talk about blocking heuristics
-Emphasis on simplicity
-How do we make tracing data effective
--->
-
 # Accessibility: Lightbeam is easy to use and available to all Firefox users.
 
 Currently Lightbeam is implemented as a Firefox addon. This limits the accessibility of Lightbeam to Firefox users, because first they must discover it before installing it. In particular, for users who have enabled Do Not Track in Firefox, they should be able to take advantage of Lightbeam's blocking functionality without having to install an addon.
@@ -68,13 +59,12 @@ Lightbeam's main source of information comes from the Firefox event, "http-on-ex
 
 Lightbeam's current UI may be too complex. To improve the UI, we will:
 
-* Eliminate the clock UI.
 * Simplify textual descriptions.
 * Automatically filter information that is most important (related to the sidebar view)
 * Introduce simple indicators (such as a audio indicator, or a ok-or-not score) for when the user is being tracked.
 
 # Timeline
-We track our progress through github milestones and aim to release approximately every month. To see the milestones for the next few releases, please visit https://github.com/mozilla/lightbeam/milestones.
+We track our progress through github milestones. To see the milestones for the next few releases, please visit https://github.com/mozilla/lightbeam/milestones.
 
 <!--
 Alex's wishlist: https://etherpad.mozilla.org/lightbeam-roadmap
